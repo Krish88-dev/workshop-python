@@ -131,16 +131,16 @@ print("principal =",principal.collegename,"  ",principal.studentname)
 print("teacher =",teacher.collegename,"  ",teacher.studentname)
 print("acc=",acc.collegename," ",acc.studentname)
 
- where we can declare static variable?
-inside a class but outside of method ,in a constructor by using class name ,in a instance method by using class name,
-in a class method using class name or cls varible, static method by using class Name
+ #where we can declare static variable?
+ #inside a class but outside of method ,in a constructor by using class name ,in a instance method by using class name,
+ #in a class method using class name or cls varible, static method by using class Name
 
 
-how do we acsess static varible?
-inside instance method using self or class name,in a constructor by using class name, in a instance method by using class name 
+#how do we acsess static varible?
+#inside instance method using self or class name,in a constructor by using class name, in a instance method by using class name 
 
 
-static method
+#static method
 class student:  
     #by using class name we can acess static method
     @staticmethod #decoder
